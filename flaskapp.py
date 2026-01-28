@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 
 app = Flask(__name__)
 
-# ---------------- Algorithms ---------------- #
+# Following are all the algorithms got with the help of AI #
 
 def bubble_sort(arr):
     n = len(arr)
